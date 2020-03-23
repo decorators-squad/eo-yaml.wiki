@@ -42,7 +42,7 @@ The thing about Folded Block Scalars is that the **new lines** will not be taken
 ## YAML Literal Block Scalar (parent line ends with ``|``)
 
 ```yaml
-  literal:|
+  literal: |
     line 1
     line 2
     line 3
