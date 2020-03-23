@@ -46,7 +46,7 @@ Put the above YAML in a file called ``team.yml`` and read it:
 
 ```java
 YamlMapping team = Yaml.createYamlInput(
-    new File("mapping.yml")
+    new File("team.yml")
 ).readYamlMapping();
 String architect = team.string("architect");
 YamlSequence devs = team.yamlSequence("developers");
