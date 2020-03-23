@@ -48,5 +48,5 @@ The thing about Folded Block Scalars is that the **new lines** will not be taken
     line 3
 ```
 
-In Literal Block Scalars is that the **new lines** is respected, so when you read it, you will get multiple lines.
+In Literal Block Scalars the **new lines** are respected, so when you read it, you will get multiple lines.
 Literal => "DO care about New Lines"
