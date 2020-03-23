@@ -33,7 +33,7 @@ final YamlStream built = Yaml.createYamlStreamBuilder()
     .build();
 final Collection<YamlNode> documents = built.values()
 //OR, you can use Java 8's Stream API.
-build.filter(...).map(...).collect(...)
+built.filter(...).map(...).collect(...)
 ```
 
 # Reading a YAML Stream:
@@ -44,5 +44,5 @@ Put the above YAML Stream in a file called ``temps.yml``, and read it as follows
 final YamlStream read = Yaml.createYamlInput(new File("temps.yml")).readYamlStream();
 final Collection<YamlNode> documents = built.values()
 //OR, you can use Java 8's Stream API.
-build.filter(...).map(...).collect(...)
+read.filter(...).map(...).collect(...)
 ```
