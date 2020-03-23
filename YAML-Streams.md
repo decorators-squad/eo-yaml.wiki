@@ -16,7 +16,7 @@ A YAML Stream is a collection of YAMLs coming altogether, separated by ``---`` (
   time: 20
 ...
 ```
-However, pay attention that the documents in a YAML Stream don't necessarily have go have the same format. There can be different types of YAML coming. Maybe the first is a mapping, the second is a sequence etc.
+However, pay attention that the documents in a YAML Stream don't necessarily have to have the same format. There can be different types of YAML coming. Maybe the first is a mapping, the second is a sequence etc.
 
 # Building a YAML Stream
 
