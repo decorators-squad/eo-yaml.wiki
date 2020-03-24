@@ -48,3 +48,21 @@ final Collection<YamlNode> documents = built.values()
 //OR, you can use Java 8's Stream API.
 read.filter(...).map(...).collect(...)
 ```
+
+# Printing a YAML Stream:
+
+To print the above ``read`` YamlStream, just call ``toString()``:
+
+```yaml
+---
+  temperature: 25C
+  time: 12
+---
+  temperature: 20C
+  time: 16
+---
+  temperature: 19C
+  time: 20
+```
+
+Note that our print does not have the End Markers (``...``). We try to keep our printed YAMLs as simple as possible and, since they are optional, we chose to not print them.
