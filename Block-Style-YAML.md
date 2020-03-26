@@ -1,6 +1,6 @@
 # Block-Style YAML
 
-This is the simplest form of YAML. A mapping or a sequence, no fancy stuff. Perfect for simple configuration files:
+This is the most common form of YAML. **Indentation matters**, since it dictates where a node starts and where it ends. In principle, child nodes should be indented after parent nodes by **2 spaces**.
 
 ## Building and printing Yaml:
 
