@@ -21,19 +21,25 @@ YamlMapping yaml = Yaml.createYamlMappingBuilder()
             .add("SherifWally")
             .build()
     ).build();
+
+final String arch = yaml.string("architect");
+final YamlSequence devs = yaml.yamlSequence("developers");
+for(final YamlNode dev : devs) { //YamlSequence is an Iterable<YamlNode>
+    //...
+}
 ```
 
 ``toString()`` methods are overriden to pretty-print the yaml, so the above ``yaml.toString()`` will print:
 
 ```yaml
 architect: amihaiemil
+devops: 
+  - rultor
+  - 0pdd
 developers: 
   - amihaiemil
   - salikjan
   - SherifWally
-devops: 
-  - rultor
-  - 0pdd
 ```
 
 Of course, if you want to build a simple sequence, just start with ``Yaml.createYamlSequenceBuilder()``.
