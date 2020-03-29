@@ -1,4 +1,4 @@
-# (Work In Progress!) Support for simple and multi-line scalars:
+# Support for simple and multi-line (block) scalars:
 
 Put the bellow in a YAML file called ``scalars.yml`` and read it
 
@@ -12,6 +12,12 @@ literal: |
   line 1
   line 2
   line 3
+```
+
+```java
+final YamlMapping map = Yaml.createYamlInput("scalars.yml").readYamlMapping();
+final String folded = map.foldedBlockScalar("folded");
+final Collection<String> literalLines = map.literalBlockScalar("literal");
 ```
 
 # YAML Plain Scalars
