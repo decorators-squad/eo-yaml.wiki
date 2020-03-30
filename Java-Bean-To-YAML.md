@@ -14,12 +14,12 @@ YamlMapping studentYaml = new YamlObjectDump(
 ``studentYaml.toString()`` will print:
 
 ```yaml
-age: 20
 firstName: John
+lastName: Doe
+age: 20
 grades: 
   CS: 10
   Math: 9
-lastName: Doe
 ```
 
 You can also parse maps (``Map<Object, Object>``) and collections (``Collection<Object>``) using ``YamlMapDump`` and ``YamlCollectionDump`` respecitvely
