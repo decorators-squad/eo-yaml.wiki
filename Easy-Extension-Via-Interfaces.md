@@ -1,5 +1,3 @@
-# Easy Extension Via Interfaces
-
 Since the library is encapsulated and you only work with Java Interfaces, you can implement these interfaces yourself in order to create new functionality. 
 
 We also offer a few extensions ourselves: 
