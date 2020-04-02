@@ -17,8 +17,8 @@ final YamlMapping original = Yaml
 final YamlMapping edited = new MergedYamlMapping(
     original,
     () -> Yaml.createYamlMappingBuilder()
-          .add("key2", "value2")
-          .build()
+              .add("key2", "value2")
+              .build()
 );
 System.out.println(edited)
 ```
