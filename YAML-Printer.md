@@ -36,3 +36,7 @@ final YamlPrinter printer = Yaml.createYamlPrinter(stgw);
 printer.print(map);
 System.out.println(stgw.toString());
 ```
+
+# The Writer Is Flushed At The End
+
+Pay attention, the provided ``java.io.Writer`` will be flushed and closed at the end of the printing, which means you can only call the ``print(...)`` method once. The second call should throw an ``IOException``.
