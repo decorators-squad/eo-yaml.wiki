@@ -1,17 +1,17 @@
 # Java Beans To YAML
 
-You can parse a Java Bean to YAML ("dump" it) as follows (attributes need to have getters and setters): 
+You can parse a Java Bean to YAML ("dump" it) as follows: 
 
 ```java
 Map<String, Integer> grades = new HashMap<>();
 grades.put("Math", 9);
 grades.put("CS", 10);
-YamlMapping studentYaml = new YamlObjectDump(
+YamlMapping student = Yaml.createYamlDump(
     new Student ("John", "Doe", 20, grades)
-).represent();
+).dumpMapping();
 ```
 
-``studentYaml.toString()`` will print:
+``student.toString()`` will print:
 
 ```yaml
 firstName: John
@@ -22,4 +22,6 @@ grades:
   Math: 9
 ```
 
-You can also parse maps (``Map<Object, Object>``) and collections (``Collection<Object>``) using ``YamlMapDump`` and ``YamlCollectionDump`` respecitvely
+The keys of the mapping are all the public, non-void and parameterless methods of the bean. If the name of the accesor method starts with the classic ``get``, we cut it out.
+
+You can also dump sequences or scalars using ``dumpSequence()`` or ``dumpScalar()`` respectively. There is also method ``dump()`` which gives you a generic ``YamlNode``.
