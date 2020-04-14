@@ -22,6 +22,6 @@ grades:
   Math: 9
 ```
 
-The keys of the mapping are all the public, non-void and parameterless methods of the bean. If the name of the accesor method starts with the classic ``get``, we cut it out. If the dumped object is a ``Map``, the keys are obviously the ones of the ``Map``.
+The keys of the mapping are all the public, non-void and parameterless methods of the bean. If the name of the accesor method starts with the classic ``get`` prefix, we cut it out. If the dumped object is a ``Map``, the keys are obviously the ones of the ``Map``.
 
 You can also dump sequences or scalars using ``dumpSequence()`` or ``dumpScalar()`` respectively. There is also method ``dump()`` which gives you a generic ``YamlNode``.
