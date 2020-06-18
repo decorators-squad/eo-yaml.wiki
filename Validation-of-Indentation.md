@@ -51,7 +51,7 @@ developers:
 
 (the elements in the ``developers`` sequence are now indented by 2 spaces relative to the ``developers`` key).
 
-**However**, bypassing the validation and letting eo-yaml guess the indentation is not always recommented, because the reading logic is based on indentation and there are cases where multiple indentation choices all form a correct YAML. Take the following (badly indented) YAML for example:
+**However**, bypassing the validation is not always recommended, because the reading logic is based on indentation and there are cases where multiple indentation choices all form a correct YAML. Take the following (badly indented) YAML for example:
 
 ```yaml
 contributors:
