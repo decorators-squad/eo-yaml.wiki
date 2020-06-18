@@ -74,7 +74,7 @@ contributors:
 devops: travis
 ```
 
-notice the ``devlops: travis`` pair is part of the ``contributors`` mapping, as well as the root mapping. This is because both the following YAMLs are correct and eo-yaml cannot know which one is actually desired:
+notice the ``devops: travis`` pair is part of the ``contributors`` mapping, as well as the root mapping. This is because both the following YAMLs are correct and eo-yaml cannot know which one is actually desired:
 
 ```yaml
 # correct YAML
