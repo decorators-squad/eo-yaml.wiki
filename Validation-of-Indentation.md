@@ -22,8 +22,8 @@ Will result in:
 
 ```java
 com.amihaiemil.eoyaml.exceptions.YamlIndentationException:
-    Indentation of line 2 is not ok.
-    It should be greater than the one of line 1 by 2 spaces.
+    Indentation of line 2 [- amihaiemil] is not ok.
+    It should be greater than the one of line 1 [developers:] by 2 spaces.
     at com.amihaiemil.eoyaml.WellIndented.iterator(WellIndented.java:133)
     ...
 ```
