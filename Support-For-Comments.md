@@ -44,7 +44,6 @@ final YamlMapping commented = Yaml.createYamlMappingBuilder()
         Yaml.createYamlScalarBuilder()
             .addLine("eo-yaml")
             .buildPlainScalar("name of the project")
-            //if the comment has more lines, it will be written above the scalar, otherwise inline
     )
     .build("Project Info. This comment refers to the whole document.");
 ```
@@ -99,4 +98,34 @@ You can also access the two comments independently, if you cast the Comment to S
 final ScalarComment comment = (ScalarComment) project.value("name").comment();
 System.out.println(comment.above().value()); //"name of the project"
 System.out.println(comment.inline().value()); //"simple name, without the repo"
+```
+
+Can be built as follows (all the ``build()`` methods are overloaded to also accept comments):
+```java
+final YamlMapping commented = Yaml.createYamlMappingBuilder()
+    .add(
+        "architects",
+        Yaml.createYamlSequenceBuilder()
+            .add("mihai")
+            .add("sherif")
+            .build("architects of the project")
+    )
+    .add(
+        "developers",
+        Yaml.createYamlSequenceBuilder()
+            .add("rultor")
+            .add("salikjan")
+            .add("sherif")
+            .build("all the contributors")
+    )
+    .add(
+        "name",
+        Yaml.createYamlScalarBuilder()
+            .addLine("eo-yaml")
+            .buildPlainScalar(
+                "name of the project",            //comment above the scalar
+                "simple name, without the repo"   //comment inline with the scalar
+            )
+    )
+    .build("Project Info. This comment refers to the whole document.");
 ```
