@@ -43,7 +43,8 @@ final YamlMapping commented = Yaml.createYamlMappingBuilder()
         "name",
         Yaml.createYamlScalarBuilder()
             .addLine("eo-yaml")
-            .buildPlainScalar("name of the project") //if the comment has more lines, it will be written above the scalar, otherwise inline
+            .buildPlainScalar("name of the project")
+            //if the comment has more lines, it will be written above the scalar, otherwise inline
     )
     .build("Project Info. This comment refers to the whole document.");
 ```
