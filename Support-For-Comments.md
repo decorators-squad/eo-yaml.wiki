@@ -87,8 +87,8 @@ In this case, the two comments are concatenated with newLine:
 
 ```java
 final Comment comment = project.value("name").comment();
-final String name = comment.value();
-System.out.println(name);
+System.out.println(comment.value());
+
 "name of the project
 simple name, without the repo"
 ```
