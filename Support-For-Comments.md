@@ -43,7 +43,7 @@ final YamlMapping commented = Yaml.createYamlMappingBuilder()
         "name",
         Yaml.createYamlScalarBuilder()
             .addLine("eo-yaml")
-            .buildPlainScalar("name of the project")
+            .buildPlainScalar("name of the project") //if the comment has more lines, it will be written above the scalar, otherwise inline
     )
     .build("Project Info. This comment refers to the whole document.");
 ```
@@ -61,3 +61,41 @@ final String devs = project.yamlSequence("developers").comment().value();//"all 
 final String name = project.value("name").comment().value();//"name of the project"
 ```
 The ``comment()`` methods are returning a ``Comment`` which has a ``value()`` and can also tell you which node it refers to via the ``yamlNode()`` method. So if a ``Comment`` gets "lost" around your codebase, you'll always know where it came from.
+
+# Special Case: Scalar Comments
+
+Mappings and sequences can have a single comment, the one above them. However, scalars can have two comments: one above and one inline.
+
+```yaml
+# Project Info. This comment refers to the whole document.
+---
+# architects of the project
+architects:
+  - mihai
+  - sherif
+# all the contributors
+developers:
+  - rultor
+  - salikjan
+  - sherif
+# name of the project
+name: "eo-yaml" # simple name, without the repo
+```
+
+In this case, the two comments are concatenated with newLine:
+
+```java
+final Comment comment = project.value("name").comment();
+final String name = comment.value();
+System.out.println(name);
+"name of the project
+simple name, without the repo"
+```
+
+You can also access the two comments independently, if you cast the Comment to ScalarComment:
+
+```java
+final ScalarComment comment = (ScalarComment) project.value("name").comment();
+System.out.println(comment.above().value()); //"name of the project"
+System.out.println(comment.inline().value()); //"simple name, without the repo"
+```
