@@ -3,12 +3,11 @@
 You can parse a Java Bean to YAML ("dump" it) as follows: 
 
 ```java
-Map<String, Integer> grades = new HashMap<>();
+final Map<String, Integer> grades = new HashMap<>();
 grades.put("Math", 9);
 grades.put("CS", 10);
-YamlMapping student = Yaml.createYamlDump(
-    new Student ("John", "Doe", 20, grades)
-).dumpMapping();
+final Student student = new Student ("John", "Doe", 20, grades);
+YamlMapping student = Yaml.createYamlDump(student).dumpMapping();
 ```
 
 ``student.toString()`` will print:
