@@ -6,7 +6,7 @@ You can parse a Java Bean to YAML ("dump" it) as follows:
 final Map<String, Integer> grades = new HashMap<>();
 grades.put("Math", 9);
 grades.put("CS", 10);
-final Student student = new Student ("John", "Doe", 20, grades);
+final Student student = new Student("John", "Doe", 20, grades);
 YamlMapping student = Yaml.createYamlDump(student).dumpMapping();
 ```
 
