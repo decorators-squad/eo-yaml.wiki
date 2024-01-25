@@ -1,0 +1,3 @@
+We offer the convenient [YamlVisitor](https://github.com/decorators-squad/eo-yaml/blob/master/src/main/java/com/amihaiemil/eoyaml/YamlVisitor.java) interface, as well as the accompanying methods (``YamlNode.accept(...)``, ``YamlNode.children()``), so you can easily implement any visitor on top of your YamlNode. Just implement this interface and all the elements of a YAML object will be visited one by one. 
+
+See [YamlPrintVisitor](https://github.com/decorators-squad/eo-yaml/blob/master/src/main/java/com/amihaiemil/eoyaml/YamlPrintVisitor.java), for an example.
