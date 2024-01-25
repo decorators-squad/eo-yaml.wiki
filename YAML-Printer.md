@@ -19,6 +19,8 @@ final YamlPrinter printer = Yaml.createYamlPrinter(
 printer.print(map); //file map.yml will be created and written.
 ```
 
+We also offer the overloaded method ``Yaml.createYamlPrinter(Writer writer, String lineSeparator)``, so you can customize the line endings (by default, ``System.lineSeparator()`` is used).
+
 # Print As String
 
 All the ``toString()`` methods are already implemented using a ``YamlPrinter`` that works with a ``StringWriter``.
