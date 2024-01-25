@@ -42,3 +42,7 @@ System.out.println(stgw.toString());
 # The Writer Is Flushed At The End
 
 Pay attention, the provided ``java.io.Writer`` will be flushed and closed at the end of the printing, which means you can only call the ``print(...)`` method once. The second call **may** throw an ``IOException``.
+
+# Yaml Visitor
+
+We offer the interface [YamlVisitor](https://github.com/decorators-squad/eo-yaml/wiki/YAML-Visitor) which you can use to implement your own printer if you're not happy with the defaults. 
