@@ -60,5 +60,5 @@ YamlMapping yaml = Yaml.createYamlMappingBuilder()
             .build()
     ).build();
 ```
-For this, you will need to have an implementation of the [JSON Pocessing (JSON-P) Specification](https://javaee.github.io/jsonp/) in your classpath (eo-yaml only offers the API of the spec, you need to add the implementation as dependency).
+For this, you will need to have an implementation of the [JSON Pocessing (JSON-P)/JSR 374 Specification](https://javaee.github.io/jsonp/) in your classpath (eo-yaml only offers the API of the spec, you need to add the implementation as dependency).
 
