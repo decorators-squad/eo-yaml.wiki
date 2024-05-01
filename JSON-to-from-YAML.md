@@ -33,4 +33,15 @@ developers:
   - salikjan
   - SherifWally
 ```
+# YAML to JSON
+
+``YamlMapping`` offers the method ``toJsonObject()`` which will turn it into a ``javax.json.JsonObject``.
+
+``YamlSequence`` offers the method ``toJsonArray()`` which will turn it into a ``javax.json.JsonArray``.
+
+``YamlStream`` offers the method ``toJsonArray()`` which will turn it into a ``javax.json.JsonArray``.
+
+``YamlNode`` offers the method ``toJsonValue()`` which will turn it into a ``javax.json.JsonValue``.
+
+
 **Pay attention:** to use this functionality, you will need to have an implementation of the [JSON Pocessing (JSON-P)/JSR 374 Specification](https://javaee.github.io/jsonp/) in your classpath (eo-yaml only offers the API of the spec, you need to add the implementation as dependency).
