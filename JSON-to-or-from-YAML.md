@@ -36,6 +36,8 @@ developers:
 # YAML to JSON
 
 ``YamlMapping`` offers the method ``toJsonObject()`` which will turn it into a ``javax.json.JsonObject``.
+  - mappings containing keys which are not strings cannot be converted to JSON, because JSON does not support complex keys.
+    You will get an exception if you'll try to convert a mapping which has non-scalar keys. 
 
 ``YamlSequence`` offers the method ``toJsonArray()`` which will turn it into a ``javax.json.JsonArray``.
 
