@@ -11,6 +11,7 @@ double: 2.05
 long: 32165498
 localDate: 2007-12-03
 localDateTime: 2007-12-03T10:15:30
+boolean: true
 ...
 ```
 
@@ -22,6 +23,7 @@ double dbValue = map.doubleNumber("double");
 long lnValue = map.longNumber("long");
 java.time.LocalDate date = map.date("localDate");
 java.time.LocalDateTime dateTime = map.dateTime("localDateTime");
+boolean lnValue = map.bool("boolean");
 ```
 
 The same type-casting methods are available for ``YamlSequence`` as well, of course.
